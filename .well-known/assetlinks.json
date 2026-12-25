@@ -5,5 +5,12 @@
         "package_name": "io.github.romini1993.twa",
         "sha256_cert_fingerprints": ["F5:0C:A5:DF:4A:F0:60:0A:13:43:5C:BE:99:28:8D:B8:C5:8D:C7:53:67:97:35:C5:6F:BC:AC:1A:35:47:5A:EF"]
       }
+    },
+    {
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.romini.apptrade",
+        "sha256_cert_fingerprints": ["0A:A5:B3:4F:66:30:FA:23:F8:37:B8:51:41:68:5E:3E:F5:2B:E1:7C:CA:37:77:24:C5:57:53:BB:F1:6A:0F:D6"]
+      }
     }]
-
